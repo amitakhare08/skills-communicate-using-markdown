@@ -1,5 +1,6 @@
 # Heading 1
 Test content under heading1
+<img alt="Cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
 
 ## Heading 2
 Test content under heading2
