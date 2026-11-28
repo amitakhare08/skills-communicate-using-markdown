@@ -1,5 +1,6 @@
 # Heading 1
 Test content under heading1
+<img alt="Cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
 
 ## Heading 2
 Test content under heading2
@@ -22,4 +23,3 @@ ffmpeg -i input.mp4 -vf "negate,hue=h=180,eq=contrast=1.2:saturation=1.1" output
 
 - [x] Task is complete
 - [ ] Task is not complete
-![My new Image](mini-flags.png)
